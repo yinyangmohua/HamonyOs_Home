@@ -1,0 +1,31 @@
+{
+  "name": "@mobj/home",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "Index.ets",
+  "author": "xbj",
+  "license": "Apache-2.0",
+  "keywords": [
+    "harmonyos",
+    "utility",
+    "your-keywords"
+  ],
+  "repository": "https://github.com/your_username/your_repo.git",
+  "homepage": "https://github.com/your_username/your_repo",
+  "bugs": {
+    "url": "https://github.com/your_username/your_repo/issues",
+    "email": "your_email@example.com"
+  },
+  "engines": {
+    "harmonyos": ">=5.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "files": [
+    "Index.ets",
+    "src/**/*",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ]
+}
